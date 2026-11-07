@@ -335,13 +335,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStop() {
         super.onStop()
-        // If not navigating to internal settings and not in PiP, lock app by finishing
-        val isInPip = if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.N) {
-            isInPictureInPictureMode
-        } else {
-            false
-        }
-        if (!isNavigatingToInternalActivity && !isInPip) {
+        // If not navigating to internal settings, lock app by finishing
+        if (!isNavigatingToInternalActivity) {
             destroyAllSessions()
             finish()
         }
@@ -352,14 +347,6 @@ class MainActivity : AppCompatActivity() {
             sessions[currentSessionIndex].goBack()
         } else {
             super.onBackPressed()
-        }
-    }
-
-    override fun onUserLeaveHint() {
-        super.onUserLeaveHint()
-        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-            val params = android.app.PictureInPictureParams.Builder().build()
-            enterPictureInPictureMode(params)
         }
     }
 
