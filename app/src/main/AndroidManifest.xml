@@ -49,6 +49,12 @@
             android:name=".LlmSettingsActivity"
             android:exported="false"
             android:label="@string/llm_settings_title" />
+
+        <activity
+            android:name=".OfflineArticleActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"
+            android:label="@string/offline_articles_title" />
             
     </application>
 </manifest>

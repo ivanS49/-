@@ -56,6 +56,33 @@
             android:layout_marginBottom="16dp"/>
 
         <Switch
+            android:id="@+id/switchAdBlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_adblock"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <Switch
+            android:id="@+id/switchHttpsOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_https_only"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <Switch
+            android:id="@+id/switchStripTracking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_strip_tracking"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <Switch
             android:id="@+id/switchSlow3g"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

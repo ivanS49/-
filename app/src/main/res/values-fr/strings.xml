@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Authorization</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">Heure locale de l\'appareil : %1$s</string>
     <string name="llm_date_result">Date actuelle sur l\'appareil : %1$s</string>
     <string name="llm_search_result_header">[Moteur RechercheWeb] Requête : \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">Bloqueur de publicités et traqueurs</string>
+    <string name="settings_https_only">Mode HTTPS uniquement</string>
+    <string name="settings_strip_tracking">Nettoyer les paramètres de suivi (URL)</string>
+    <string name="https_warning_title">Connexion non chiffrée (HTTP)</string>
+    <string name="https_warning_message">Le site %1$s utilise un protocole HTTP non chiffré. Vos données peuvent être interceptées.</string>
+    <string name="https_upgrade_btn">Passer en HTTPS</string>
+    <string name="https_continue_http_btn">Continuer en HTTP</string>
+    <string name="https_status_secure">Connexion HTTPS chiffrée</string>
+    <string name="https_status_insecure">Attention : HTTP non chiffré !</string>
+    <string name="https_status_internal">Page interne sécurisée</string>
+    <string name="warning_dont_ask_session">Ne plus demander pour ce site (session)</string>
+    <string name="menu_find_in_page">Rechercher dans la page</string>
+    <string name="find_in_page_hint">Rechercher...</string>
+    <string name="menu_save_offline">Enregistrer hors ligne</string>
+    <string name="menu_offline_articles">Articles enregistrés</string>
+    <string name="offline_articles_title">Articles hors ligne</string>
+    <string name="offline_articles_empty">Aucun article enregistré</string>
+    <string name="offline_article_saved">Article enregistré dans le coffre chiffré</string>
+    <string name="offline_article_save_failed">Impossible d\'extraire le texte de l\'article</string>
+    <string name="offline_article_deleted">Article supprimé</string>
+    <string name="offline_article_delete_confirm">Supprimer cet article enregistré ?</string>
+    <string name="offline_read_saved_btn">Lire les articles hors ligne</string>
+    <string name="url_copied_clean">Lien nettoyé copié</string>
 </resources>

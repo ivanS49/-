@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">تفويض</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">الوقت المحلي للجهاز: %1$s</string>
     <string name="llm_date_result">التاريخ الحالي على الجهاز: %1$s</string>
     <string name="llm_search_result_header">[محرك البحث عبر الويب] الاستعلام: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">مانع الإعلانات وأدوات التتبع</string>
+    <string name="settings_https_only">وضع HTTPS فقط</string>
+    <string name="settings_strip_tracking">إزالة معلمات التتبع من الروابط</string>
+    <string name="https_warning_title">اتصال غير مشفر (HTTP)</string>
+    <string name="https_warning_message">الموقع %1$s يستخدم بروتوكول HTTP غير مشفر. قد يتم اعتراض بياناتك.</string>
+    <string name="https_upgrade_btn">الفتح عبر HTTPS</string>
+    <string name="https_continue_http_btn">المتابعة عبر HTTP</string>
+    <string name="https_status_secure">اتصال HTTPS مشفر وآمن</string>
+    <string name="https_status_insecure">تحذير: اتصال HTTP غير مشفر!</string>
+    <string name="https_status_internal">صفحة داخلية آمنة</string>
+    <string name="warning_dont_ask_session">عدم التحذير لهذا الموقع (هذه الجلسة)</string>
+    <string name="menu_find_in_page">البحث في الصفحة</string>
+    <string name="find_in_page_hint">بحث عن نص...</string>
+    <string name="menu_save_offline">حفظ المقالة للقراءة بلا إنترنت</string>
+    <string name="menu_offline_articles">المقالات المحفوظة</string>
+    <string name="offline_articles_title">المقالات المحفوظة</string>
+    <string name="offline_articles_empty">لا توجد مقالات محفوظة</string>
+    <string name="offline_article_saved">تم حفظ المقالة في الخزنة المشفرة</string>
+    <string name="offline_article_save_failed">تعذر استخراج نص المقالة</string>
+    <string name="offline_article_deleted">تم حذف المقالة</string>
+    <string name="offline_article_delete_confirm">حذف المقالة المحفوظة من الخزنة؟</string>
+    <string name="offline_read_saved_btn">قراءة المقالات المحفوظة بلا إنترنت</string>
+    <string name="url_copied_clean">تم نسخ الرابط النظيف</string>
 </resources>

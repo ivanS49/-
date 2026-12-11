@@ -15,12 +15,15 @@
         android:orientation="horizontal"
         android:background="#1E1E1E"
         android:gravity="center_vertical"
-        android:padding="8dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
         app:layout_constraintTop_toTopOf="parent">
 
         <ImageButton
             android:id="@+id/btnBack"
-            android:layout_width="40dp"
+            android:layout_width="36dp"
             android:layout_height="40dp"
             android:src="@android:drawable/ic_media_previous"
             android:background="?attr/selectableItemBackgroundBorderless"
@@ -28,7 +31,7 @@
 
         <ImageButton
             android:id="@+id/btnForward"
-            android:layout_width="40dp"
+            android:layout_width="36dp"
             android:layout_height="40dp"
             android:src="@android:drawable/ic_media_next"
             android:background="?attr/selectableItemBackgroundBorderless"
@@ -36,42 +39,147 @@
 
         <ImageButton
             android:id="@+id/btnReload"
-            android:layout_width="40dp"
+            android:layout_width="36dp"
             android:layout_height="40dp"
             android:src="@android:drawable/ic_popup_sync"
             android:background="?attr/selectableItemBackgroundBorderless"
             app:tint="#FFFFFF" />
 
-        <EditText
-            android:id="@+id/urlEditText"
+        <LinearLayout
+            android:id="@+id/urlBarContainer"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:orientation="horizontal"
             android:background="#333333"
-            android:textColor="#FFFFFF"
-            android:hint="@string/search_hint"
-            android:textColorHint="#AAAAAA"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
-            android:inputType="textUri"
-            android:imeOptions="actionGo|flagNoPersonalizedLearning" />
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:paddingEnd="2dp">
+
+            <ImageView
+                android:id="@+id/ivSecurityLock"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:padding="2dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@android:drawable/ic_secure"
+                app:tint="#999999" />
+
+            <EditText
+                android:id="@+id/urlEditText"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:textColor="#FFFFFF"
+                android:hint="@string/search_hint"
+                android:textColorHint="#AAAAAA"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:singleLine="true"
+                android:inputType="textUri"
+                android:imeOptions="actionGo|flagNoPersonalizedLearning" />
+
+            <ImageButton
+                android:id="@+id/btnReader"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:src="@android:drawable/ic_menu_agenda"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:tint="#CCCCCC"
+                android:contentDescription="@string/menu_reader" />
+        </LinearLayout>
 
         <ImageButton
             android:id="@+id/btnMenu"
-            android:layout_width="40dp"
+            android:layout_width="38dp"
             android:layout_height="40dp"
-            android:layout_marginStart="8dp"
+            android:layout_marginStart="2dp"
             android:src="@android:drawable/ic_menu_more"
             android:background="?attr/selectableItemBackgroundBorderless"
             app:tint="#FFFFFF"
             android:contentDescription="@string/menu_settings" />
     </LinearLayout>
 
+    <ProgressBar
+        android:id="@+id/pageProgressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:max="100"
+        android:progressTint="#4CAF50"
+        android:progressBackgroundTint="#1E1E1E"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/topBar" />
+
+    <!-- Find in Page Bar -->
+    <LinearLayout
+        android:id="@+id/findInPageBar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:background="#252525"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/pageProgressBar">
+
+        <EditText
+            android:id="@+id/editFindQuery"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#333333"
+            android:hint="@string/find_in_page_hint"
+            android:textColorHint="#999999"
+            android:textColor="#FFFFFF"
+            android:singleLine="true"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textSize="14sp"
+            android:imeOptions="actionSearch|flagNoPersonalizedLearning" />
+
+        <TextView
+            android:id="@+id/tvFindCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0/0"
+            android:textColor="#AAAAAA"
+            android:textSize="12sp"
+            android:paddingStart="8dp"
+            android:paddingEnd="6dp" />
+
+        <ImageButton
+            android:id="@+id/btnFindPrev"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@android:drawable/arrow_up_float"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#FFFFFF" />
+
+        <ImageButton
+            android:id="@+id/btnFindNext"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@android:drawable/arrow_down_float"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#FFFFFF" />
+
+        <ImageButton
+            android:id="@+id/btnFindClose"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="#CCCCCC" />
+    </LinearLayout>
+
     <org.mozilla.geckoview.GeckoView
         android:id="@+id/geckoView"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        app:layout_constraintTop_toBottomOf="@id/topBar"
+        app:layout_constraintTop_toBottomOf="@id/findInPageBar"
         app:layout_constraintBottom_toBottomOf="parent" />
 
     <!-- VPN Warning Overlay -->
@@ -101,6 +209,17 @@
             android:layout_marginTop="24dp"
             android:textColor="#D32F2F"
             android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnOfflineVaultFromVpn"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/offline_read_saved_btn"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

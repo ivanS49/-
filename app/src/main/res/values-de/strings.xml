@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Authorization</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">Lokale Gerätezeit: %1$s</string>
     <string name="llm_date_result">Aktuelles Gerätedatum: %1$s</string>
     <string name="llm_search_result_header">[WebSearch Engine] Abfrage: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">Werbe- &amp; Tracker-Blocker</string>
+    <string name="settings_https_only">Nur-HTTPS-Modus</string>
+    <string name="settings_strip_tracking">Tracking-Parameter aus Links entfernen</string>
+    <string name="https_warning_title">Unverschlüsselte Verbindung (HTTP)</string>
+    <string name="https_warning_message">Die Seite %1$s nutzt unverschlüsseltes HTTP. Ihre Daten können abgefangen werden.</string>
+    <string name="https_upgrade_btn">Mit HTTPS öffnen</string>
+    <string name="https_continue_http_btn">Über HTTP fortfahren</string>
+    <string name="https_status_secure">Verschlüsselte HTTPS-Verbindung</string>
+    <string name="https_status_insecure">Warnung: Unverschlüsseltes HTTP!</string>
+    <string name="https_status_internal">Interne sichere Seite</string>
+    <string name="warning_dont_ask_session">Für diese Seite nicht mehr fragen (Sitzung)</string>
+    <string name="menu_find_in_page">Auf Seite suchen</string>
+    <string name="find_in_page_hint">Text suchen...</string>
+    <string name="menu_save_offline">Artikel offline speichern</string>
+    <string name="menu_offline_articles">Gespeicherte Artikel</string>
+    <string name="offline_articles_title">Offline-Artikel</string>
+    <string name="offline_articles_empty">Keine gespeicherten Artikel</string>
+    <string name="offline_article_saved">Artikel im verschlüsselten Tresor gespeichert</string>
+    <string name="offline_article_save_failed">Artikeltext konnte nicht extrahiert werden</string>
+    <string name="offline_article_deleted">Artikel gelöscht</string>
+    <string name="offline_article_delete_confirm">Gespeicherten Artikel löschen?</string>
+    <string name="offline_read_saved_btn">Gespeicherte Artikel offline lesen</string>
+    <string name="url_copied_clean">Bereinigter Link kopiert</string>
 </resources>

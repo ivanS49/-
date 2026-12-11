@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Authorization</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">设备本地时间: %1$s</string>
     <string name="llm_date_result">设备当前日期: %1$s</string>
     <string name="llm_search_result_header">[网页搜索引擎] 查询: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">广告与追踪器拦截</string>
+    <string name="settings_https_only">仅 HTTPS 模式</string>
+    <string name="settings_strip_tracking">清除链接中的追踪参数</string>
+    <string name="https_warning_title">未加密连接 (HTTP)</string>
+    <string name="https_warning_message">网站 %1$s 使用未加密的 HTTP 协议，您的数据和阅读内容可能被截获。</string>
+    <string name="https_upgrade_btn">使用 HTTPS 打开</string>
+    <string name="https_continue_http_btn">继续使用 HTTP</string>
+    <string name="https_status_secure">HTTPS 安全加密连接</string>
+    <string name="https_status_insecure">警告：未加密的 HTTP！</string>
+    <string name="https_status_internal">内部安全页面</string>
+    <string name="warning_dont_ask_session">本次会话不再提醒此网站</string>
+    <string name="menu_find_in_page">页内查找</string>
+    <string name="find_in_page_hint">查找文本...</string>
+    <string name="menu_save_offline">离线保存文章</string>
+    <string name="menu_offline_articles">已保存文章</string>
+    <string name="offline_articles_title">离线文章</string>
+    <string name="offline_articles_empty">暂无保存的离线文章</string>
+    <string name="offline_article_saved">文章已保存至加密存储库</string>
+    <string name="offline_article_save_failed">无法提取文章正文</string>
+    <string name="offline_article_deleted">文章已删除</string>
+    <string name="offline_article_delete_confirm">确定删除已保存的文章吗？</string>
+    <string name="offline_read_saved_btn">离线阅读已保存文章</string>
+    <string name="url_copied_clean">已复制净化后的链接</string>
 </resources>

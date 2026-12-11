@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Авторизация</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">Локальное время устройства: %1$s</string>
     <string name="llm_date_result">Текущая дата на устройстве: %1$s</string>
     <string name="llm_search_result_header">[WebSearch Engine] Запрос: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">Блокировщик рекламы и трекеров</string>
+    <string name="settings_https_only">Режим «Только HTTPS»</string>
+    <string name="settings_strip_tracking">Очистка трекинг-параметров в ссылках</string>
+    <string name="https_warning_title">Незашифрованное соединение (HTTP)</string>
+    <string name="https_warning_message">Сайт %1$s использует незащищённый протокол HTTP. Передаваемые данные и читаемые новости могут быть перехвачены.</string>
+    <string name="https_upgrade_btn">Открыть по HTTPS</string>
+    <string name="https_continue_http_btn">Продолжить по HTTP</string>
+    <string name="https_status_secure">Защищённое HTTPS-соединение</string>
+    <string name="https_status_insecure">Внимание: незашифрованный HTTP!</string>
+    <string name="https_status_internal">Внутренняя защищённая страница</string>
+    <string name="warning_dont_ask_session">Не спрашивать для этого сайта (сессия)</string>
+    <string name="menu_find_in_page">Найти на странице</string>
+    <string name="find_in_page_hint">Поиск по тексту...</string>
+    <string name="menu_save_offline">Сохранить статью оффлайн</string>
+    <string name="menu_offline_articles">Сохранённые статьи</string>
+    <string name="offline_articles_title">Оффлайн-статьи</string>
+    <string name="offline_articles_empty">Нет сохранённых статей</string>
+    <string name="offline_article_saved">Статья сохранена в зашифрованное хранилище</string>
+    <string name="offline_article_save_failed">Не удалось извлечь текст статьи</string>
+    <string name="offline_article_deleted">Статья удалена</string>
+    <string name="offline_article_delete_confirm">Удалить сохранённую статью из хранилища?</string>
+    <string name="offline_read_saved_btn">Читать сохранённые статьи оффлайн</string>
+    <string name="url_copied_clean">Очищенная ссылка скопирована</string>
 </resources>

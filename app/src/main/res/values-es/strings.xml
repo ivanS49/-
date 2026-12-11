@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Authorization</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">Hora local del dispositivo: %1$s</string>
     <string name="llm_date_result">Fecha actual en el dispositivo: %1$s</string>
     <string name="llm_search_result_header">[Motor BúsquedaWeb] Consulta: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">Bloqueador de anuncios y rastreadores</string>
+    <string name="settings_https_only">Modo Solo HTTPS</string>
+    <string name="settings_strip_tracking">Limpiar parámetros de rastreo en enlaces</string>
+    <string name="https_warning_title">Conexión sin cifrar (HTTP)</string>
+    <string name="https_warning_message">El sitio %1$s usa HTTP sin cifrar. Tus datos pueden ser interceptados.</string>
+    <string name="https_upgrade_btn">Abrir con HTTPS</string>
+    <string name="https_continue_http_btn">Continuar por HTTP</string>
+    <string name="https_status_secure">Conexión HTTPS cifrada</string>
+    <string name="https_status_insecure">Advertencia: ¡HTTP sin cifrar!</string>
+    <string name="https_status_internal">Página interna segura</string>
+    <string name="warning_dont_ask_session">No volver a preguntar en este sitio (sesión)</string>
+    <string name="menu_find_in_page">Buscar en la página</string>
+    <string name="find_in_page_hint">Buscar texto...</string>
+    <string name="menu_save_offline">Guardar artículo sin conexión</string>
+    <string name="menu_offline_articles">Artículos guardados</string>
+    <string name="offline_articles_title">Artículos sin conexión</string>
+    <string name="offline_articles_empty">No hay artículos guardados</string>
+    <string name="offline_article_saved">Artículo guardado en bóveda cifrada</string>
+    <string name="offline_article_save_failed">No se pudo extraer el texto del artículo</string>
+    <string name="offline_article_deleted">Artículo eliminado</string>
+    <string name="offline_article_delete_confirm">¿Eliminar artículo guardado de la bóveda?</string>
+    <string name="offline_read_saved_btn">Leer artículos guardados sin conexión</string>
+    <string name="url_copied_clean">Enlace limpio copiado</string>
 </resources>

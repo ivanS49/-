@@ -86,6 +86,18 @@ class SettingsManager(private val context: Context) {
         get() = sharedPreferences.getBoolean("strip_referrer", true)
         set(value) = sharedPreferences.edit().putBoolean("strip_referrer", value).apply()
 
+    var adBlockEnabled: Boolean
+        get() = sharedPreferences.getBoolean("adblock_enabled", true)
+        set(value) = sharedPreferences.edit().putBoolean("adblock_enabled", value).apply()
+
+    var httpsOnly: Boolean
+        get() = sharedPreferences.getBoolean("https_only", true)
+        set(value) = sharedPreferences.edit().putBoolean("https_only", value).apply()
+
+    var stripTrackingParams: Boolean
+        get() = sharedPreferences.getBoolean("strip_tracking_params", true)
+        set(value) = sharedPreferences.edit().putBoolean("strip_tracking_params", value).apply()
+
     var llmApiKey: String
         get() = sharedPreferences.getString("llm_api_key", "") ?: ""
         set(value) = sharedPreferences.edit().putString("llm_api_key", value).apply()
@@ -192,6 +204,9 @@ class SettingsManager(private val context: Context) {
             } else {
                 prefsMap["network.trr.mode"] = 0
             }
+
+            prefsMap["dom.security.https_only_mode"] = httpsOnly
+            prefsMap["dom.security.https_only_mode_pbm"] = httpsOnly
 
             val yamlBuilder = StringBuilder("prefs:\n")
             for ((key, value) in prefsMap) {

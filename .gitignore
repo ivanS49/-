@@ -10,6 +10,9 @@
 .cxx
 *.apk
 *.aab
+*.keystore
+*.jks
+keystore.properties
 
 # Temp scripts / dumps / binaries
 jdk-17

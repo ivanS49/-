@@ -84,6 +84,9 @@ class SettingsActivity : AppCompatActivity() {
         val switchWebRtc = findViewById<Switch>(R.id.switchWebRtc)
         val switchRfp = findViewById<Switch>(R.id.switchRfp)
         val switchReferrer = findViewById<Switch>(R.id.switchReferrer)
+        val switchAdBlock = findViewById<Switch>(R.id.switchAdBlock)
+        val switchHttpsOnly = findViewById<Switch>(R.id.switchHttpsOnly)
+        val switchStripTracking = findViewById<Switch>(R.id.switchStripTracking)
         val switchSlow3g = findViewById<Switch>(R.id.switchSlow3g)
         val editSlow3gDelay = findViewById<EditText>(R.id.editSlow3gDelay)
         
@@ -115,6 +118,9 @@ class SettingsActivity : AppCompatActivity() {
         switchWebRtc.isChecked = settingsManager.blockWebRtc
         switchRfp.isChecked = settingsManager.antiFingerprinting
         switchReferrer.isChecked = settingsManager.stripReferrer
+        switchAdBlock.isChecked = settingsManager.adBlockEnabled
+        switchHttpsOnly.isChecked = settingsManager.httpsOnly
+        switchStripTracking.isChecked = settingsManager.stripTrackingParams
         switchSlow3g.isChecked = settingsManager.slow3g
         editSlow3gDelay.setText(settingsManager.slow3gDelay.toString())
         switchDoh.isChecked = settingsManager.dohEnabled
@@ -181,6 +187,9 @@ class SettingsActivity : AppCompatActivity() {
             settingsManager.blockWebRtc = switchWebRtc.isChecked
             settingsManager.antiFingerprinting = switchRfp.isChecked
             settingsManager.stripReferrer = switchReferrer.isChecked
+            settingsManager.adBlockEnabled = switchAdBlock.isChecked
+            settingsManager.httpsOnly = switchHttpsOnly.isChecked
+            settingsManager.stripTrackingParams = switchStripTracking.isChecked
             settingsManager.dohEnabled = switchDoh.isChecked
             settingsManager.emulateScreen = switchEmulateScreen.isChecked
             settingsManager.updateGeckoConfig(this)

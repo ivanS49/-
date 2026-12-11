@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LLM</string>
     <string name="login_title">Authorization</string>
@@ -143,4 +143,29 @@
     <string name="llm_time_result">Device local time: %1$s</string>
     <string name="llm_date_result">Current date on device: %1$s</string>
     <string name="llm_search_result_header">[WebSearch Engine] Query: \"%1$s\"\n%2$s</string>
+
+    <!-- Alpha 1.2: Privacy, News Reading & Offline Vault -->
+    <string name="settings_adblock">Ad &amp; Tracker Blocker</string>
+    <string name="settings_https_only">HTTPS-Only Mode</string>
+    <string name="settings_strip_tracking">Strip Tracking Parameters from URLs</string>
+    <string name="https_warning_title">Unencrypted Connection (HTTP)</string>
+    <string name="https_warning_message">The site %1$s uses unencrypted HTTP. Your traffic and reading activity may be intercepted.</string>
+    <string name="https_upgrade_btn">Upgrade to HTTPS</string>
+    <string name="https_continue_http_btn">Continue via HTTP</string>
+    <string name="https_status_secure">Encrypted HTTPS Connection</string>
+    <string name="https_status_insecure">Warning: Unencrypted HTTP!</string>
+    <string name="https_status_internal">Internal Secure Page</string>
+    <string name="warning_dont_ask_session">Don\'t warn for this site (session)</string>
+    <string name="menu_find_in_page">Find in page</string>
+    <string name="find_in_page_hint">Find in page...</string>
+    <string name="menu_save_offline">Save article offline</string>
+    <string name="menu_offline_articles">Saved articles</string>
+    <string name="offline_articles_title">Offline Articles</string>
+    <string name="offline_articles_empty">No saved offline articles</string>
+    <string name="offline_article_saved">Article saved to encrypted vault</string>
+    <string name="offline_article_save_failed">Could not extract article text</string>
+    <string name="offline_article_deleted">Article deleted</string>
+    <string name="offline_article_delete_confirm">Delete saved article from encrypted vault?</string>
+    <string name="offline_read_saved_btn">Read saved articles offline</string>
+    <string name="url_copied_clean">Cleaned URL copied</string>
 </resources>
